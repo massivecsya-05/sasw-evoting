@@ -27,7 +27,7 @@ export function Layout() {
       <header className="site-header">
         <div className="shell site-header__inner">
           <Link to="/" className="brand" aria-label="SASW Elections home">
-            <span className="brand__mark">SASW</span>
+            <img className="brand__mark" src="/images/dmi-crest.jpg" alt="" />
             <span className="brand__text">
               <span className="brand__title">SASW Elections</span>
               <span className="brand__sub">DMI LL Campus</span>

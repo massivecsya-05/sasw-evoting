@@ -52,7 +52,9 @@ body::before {
   content: '';
   position: fixed;
   inset: 0;
-  background: transparent;
+  background:
+    linear-gradient(rgba(232, 242, 239, 0.88), rgba(232, 242, 239, 0.88)),
+    url('/images/dmi-crest.jpg') center / cover no-repeat;
   pointer-events: none;
   z-index: 0;
 }
@@ -140,13 +142,11 @@ button {
   place-items: center;
   width: 42px;
   height: 42px;
+  padding: 2px;
   border-radius: 9px;
   border: 1px solid rgba(36, 96, 87, 0.18);
-  background: var(--gold-dim);
-  color: var(--gold);
-  font-family: var(--serif);
-  font-size: 0.82rem;
-  letter-spacing: 0.02em;
+  background: #ffffff;
+  object-fit: contain;
   flex: none;
 }
 
